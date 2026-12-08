@@ -1200,6 +1200,31 @@
         "UT:Utah regional food tasting",
         "UT:Salt Lake City architecture"
       ]
+    },
+    {
+      "ID": "T74",
+      "Trip": "Utah — Culinary City Break & Desert Retreat",
+      "States": "UT",
+      "Option type": "Preferred",
+      "Primary theme": "Culinary",
+      "Min nights": "4",
+      "Max nights": "5",
+      "Duration band": "4–5 nights",
+      "Preferred months": "Apr",
+      "Alternative months": "",
+      "Driving estimate": "Local / flexible",
+      "Route / base": "Salt Lake City (2 nights) → fly to Moab (2–3 nights)",
+      "Notes": "First-visit option: Day 1 Salt Lake City arrival and regional food; Day 2 temple open house (2027 only), optional Capitol cherry blossoms and Monte tasting menu. No city rental car needed. Day 3 fly SLC–CNY, collect car and check into Hoodoo Moab; Goblin Valley only if early arrival allows. Day 4 Arches and guided stargazing. Four-night version: Day 5 spa and later flight home; skip Goblin Valley if arrival is late. Five-night version: Day 5 Goblin Valley and relaxation, Day 6 spa and flight home. Prefer walkable evening dining; Red Cliffs Lodge is a riverfront alternative. Avoid unnecessary Canyonlands, southern Utah or horseback riding additions. Check actual flight schedules, rental inventory, restaurant and temple reservations, moon phase, Jeep Safari dates and park requirements before booking. No dates or bookings committed.",
+      "Decision": "Undecided",
+      "Suggested intent": "First visit",
+      "Experience IDs": [
+        "UT:Monte tasting menu",
+        "UT:Salt Lake Temple 2027 open house",
+        "UT:Utah regional food tasting",
+        "UT:Arches",
+        "UT:Stargazing",
+        "UT:Hoodoo Moab & Spa Moab"
+      ]
     }
   ],
   "states": [
@@ -5830,9 +5855,9 @@
       "Predicted fit": "High",
       "Personal interest": "Explore further",
       "Hours estimate": "",
-      "Link / source URL": "",
+      "Link / source URL": "https://www.stargazingmoab.com/",
       "Research status": "Prior conversation; verify before booking",
-      "Planning context": "Consider a guided astronomy evening or resort programming; confirm availability",
+      "Planning context": "Consider a guided evening astronomy excursion from Moab rather than relying on resort grounds. Compare Stargazing Moab, Moab Dark Sky Tours and RedRock Astronomy; check transportation, cloud cancellation and moon phase.",
       "Suggested role": "Complement"
     },
     {
@@ -6531,6 +6556,48 @@
       "Link / source URL": "",
       "Research status": "Prior conversation; verify before booking",
       "Planning context": "Pastrami burgers, funeral potatoes, Utah scones and Dutch oven traditions",
+      "Suggested role": "Complement"
+    },
+    {
+      "State": "Utah",
+      "Code": "UT",
+      "Experience": "Goblin Valley State Park",
+      "Category": "Outdoors & scenery",
+      "Season / timing": "Apr, May, Sep, Oct",
+      "Predicted fit": "High",
+      "Personal interest": "Unrated",
+      "Hours estimate": "",
+      "Link / source URL": "https://stateparks.utah.gov/parks/goblin-valley/",
+      "Research status": "Prior discussion; verify schedules and availability before booking",
+      "Planning context": "Optional Moab-based excursion to whimsical sandstone formations. Allow roughly half to a full day including the round-trip drive; only include on arrival day if flight and rental timing allow.",
+      "Suggested role": "Complement"
+    },
+    {
+      "State": "Utah",
+      "Code": "UT",
+      "Experience": "Hoodoo Moab & Spa Moab",
+      "Category": "Spa & resort",
+      "Season / timing": "Year-round",
+      "Predicted fit": "High",
+      "Personal interest": "Unrated",
+      "Hours estimate": "",
+      "Link / source URL": "https://www.hilton.com/en/hotels/cnycuqq-hoodoo-moab-curio-collection-by-hilton/",
+      "Research status": "Prior discussion; verify schedules and availability before booking",
+      "Planning context": "Preferred downtown base for this option: spa, pool, on-site restaurant and walkable dinner alternatives. Confirm spa hours, late checkout and post-checkout facility access.",
+      "Suggested role": "Anchor"
+    },
+    {
+      "State": "Utah",
+      "Code": "UT",
+      "Experience": "Red Cliffs Lodge",
+      "Category": "Spa & resort",
+      "Season / timing": "Check locally",
+      "Predicted fit": "High",
+      "Personal interest": "Unrated",
+      "Hours estimate": "",
+      "Link / source URL": "https://www.redcliffslodge.com/moab/",
+      "Research status": "Prior discussion; verify schedules and availability before booking",
+      "Planning context": "Scenic riverfront alternative to Hoodoo; consider if a destination-lodge stay outweighs the convenience of walking to dinner.",
       "Suggested role": "Complement"
     }
   ],
