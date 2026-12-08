@@ -2,7 +2,7 @@
 
 Planning my 50 before 50.
 
-A strategic US travel atlas with 50 states, 70 trip options, 410 experiences, 76 seasonal entries, 27 preference categories and 11 research bookmarks migrated from the existing planning workbook.
+A strategic US travel atlas with 50 states, 73 trip options, 416 experiences, 76 seasonal entries, 27 preference categories and 11 research bookmarks migrated from the existing planning workbook.
 
 ## Run locally
 
@@ -34,3 +34,7 @@ The first implementation uses native ES modules, HTML and CSS rather than a fram
 ## Checks
 
 Data migration counts, visited state count, coverage of all 35 remaining states, unique experience keys, and JS syntax checked. Browser interaction testing and deployed-site verification are still needed.
+
+## First-visit strategy
+
+Trip visit intent (first, return, extended or flexible) is independent of status. Selected return visits do not count toward projected first-visit coverage. Assign experience roles (anchor, complement, return candidate, or unassigned), then explicitly link experiences to trips. The portfolio reports linked anchors, unknown coverage for unlinked trips, return-visit links and approximate time requirements. An unlinked anchor is not a requirement to extend a trip. Utah has initial role and link suggestions; other states remain unassigned until reviewed. The 12 exported Utah interest ratings are included as starting values; existing browser ratings override them. Personal notes from the export have not been committed. Existing version-1 backups remain compatible; new optional fields store roles, visit intents and links locally.
