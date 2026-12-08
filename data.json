@@ -292,7 +292,7 @@
       "ID": "T19",
       "Trip": "Utah parks",
       "States": "UT",
-      "Option type": "Core",
+      "Option type": "Original",
       "Primary theme": "Outdoors & scenery",
       "Min nights": "4",
       "Max nights": "6",
@@ -301,8 +301,15 @@
       "Alternative months": "Oct",
       "Driving estimate": "Higher",
       "Route / base": "Zion – Bryce – Moab",
-      "Notes": "Original; no strenuous hikes",
-      "Decision": "Undecided"
+      "Notes": "Original comprehensive road trip, retained as an option; not necessary for first-state coverage.",
+      "Decision": "Undecided",
+      "Suggested intent": "Extended visit",
+      "Experience IDs": [
+        "UT:Arches",
+        "UT:Bryce Canyon",
+        "UT:Zion",
+        "UT:Canyonlands"
+      ]
     },
     {
       "ID": "T20",
@@ -461,8 +468,13 @@
       "Alternative months": "Oct",
       "Driving estimate": "Moderate / flexible",
       "Route / base": "Zion or Moab",
-      "Notes": "Guided scenery, spa; no strenuous hiking",
-      "Decision": "Undecided"
+      "Notes": "Original flexible resort option; choose one regional base rather than combining distant parks.",
+      "Decision": "Undecided",
+      "Suggested intent": "Flexible",
+      "Experience IDs": [
+        "UT:Luxury desert resort",
+        "UT:Stargazing"
+      ]
     },
     {
       "ID": "T30",
@@ -1119,6 +1131,75 @@
       "Route / base": "Spokane – Glacier – Yellowstone – Jackson",
       "Notes": "Long transfers; not preferred",
       "Decision": "Undecided"
+    },
+    {
+      "ID": "T71",
+      "Trip": "Moab & Arches desert retreat",
+      "States": "UT",
+      "Option type": "Alternative",
+      "Primary theme": "Outdoors & scenery",
+      "Min nights": "3",
+      "Max nights": "4",
+      "Duration band": "3–4 nights",
+      "Preferred months": "Apr, Oct",
+      "Alternative months": "May, Sep",
+      "Driving estimate": "Local / flexible",
+      "Route / base": "Moab",
+      "Notes": "Arches and a desert resort are sufficient anchors for a first Utah visit. Stargazing if available; Canyonlands not required.",
+      "Decision": "Undecided",
+      "Suggested intent": "First visit",
+      "Experience IDs": [
+        "UT:Arches",
+        "UT:Luxury desert resort",
+        "UT:Stargazing"
+      ]
+    },
+    {
+      "ID": "T72",
+      "Trip": "Bryce Canyon & southern Utah",
+      "States": "UT",
+      "Option type": "Alternative",
+      "Primary theme": "Outdoors & scenery",
+      "Min nights": "3",
+      "Max nights": "4",
+      "Duration band": "3–4 nights",
+      "Preferred months": "May, Sep",
+      "Alternative months": "Jun, Oct",
+      "Driving estimate": "Local / flexible",
+      "Route / base": "Bryce / Escalante / Boulder",
+      "Notes": "Separate regional getaway for hoodoos, optional slot canyon and destination dining.",
+      "Decision": "Undecided",
+      "Suggested intent": "Return visit",
+      "Experience IDs": [
+        "UT:Bryce Canyon",
+        "UT:Guided easy slot canyon tour",
+        "UT:Hell's Backbone Grill & Farm"
+      ]
+    },
+    {
+      "ID": "T73",
+      "Trip": "Salt Lake City culinary & architecture",
+      "States": "UT",
+      "Option type": "Alternative",
+      "Primary theme": "Culinary",
+      "Min nights": "2",
+      "Max nights": "3",
+      "Duration band": "2–3 nights",
+      "Preferred months": "Apr, Sep",
+      "Alternative months": "May, Oct",
+      "Driving estimate": "Local / flexible",
+      "Route / base": "Salt Lake City",
+      "Notes": "Optional city-focused alternative; fine dining and specific historic sites rather than general sightseeing. 2027 temple open house is time-limited.",
+      "Decision": "Undecided",
+      "Suggested intent": "Flexible",
+      "Experience IDs": [
+        "UT:Monte tasting menu",
+        "UT:McCune Mansion",
+        "UT:Salt Lake Temple 2027 open house",
+        "UT:State Capitol cherry blossoms",
+        "UT:Utah regional food tasting",
+        "UT:Salt Lake City architecture"
+      ]
     }
   ],
   "states": [
@@ -1384,7 +1465,7 @@
       "State": "Utah",
       "Code": "UT",
       "Status": "Not visited",
-      "General vibe": "Desert resorts, dramatic landscapes, historic towns"
+      "General vibe": "Distinctive sandstone arches and hoodoos, desert resorts, dark skies and regional dining; one regional getaway can provide a meaningful first visit."
     },
     {
       "State": "Vermont",
@@ -5604,73 +5685,85 @@
       "State": "Utah",
       "Code": "UT",
       "Experience": "Arches",
-      "Category": "History & heritage",
-      "Season / timing": "Check locally",
+      "Category": "Outdoors & scenery",
+      "Season / timing": "Apr, May, Sep, Oct",
       "Predicted fit": "High",
-      "Personal interest": "Unrated",
+      "Personal interest": "Interested",
       "Hours estimate": "",
       "Link / source URL": "",
-      "Research status": "Prior conversation; verify before booking"
+      "Research status": "Prior conversation; verify before booking",
+      "Planning context": "Signature sandstone arches; short walks or guided sightseeing",
+      "Suggested role": "Anchor"
     },
     {
       "State": "Utah",
       "Code": "UT",
       "Experience": "Bonneville Salt Flats",
-      "Category": "History & heritage",
+      "Category": "Outdoors & scenery",
       "Season / timing": "Check locally",
       "Predicted fit": "High",
-      "Personal interest": "Unrated",
+      "Personal interest": "Maybe",
       "Hours estimate": "",
       "Link / source URL": "",
-      "Research status": "Prior conversation; verify before booking"
+      "Research status": "Prior conversation; verify before booking",
+      "Planning context": "Separate excursion west of Salt Lake City; surface conditions vary",
+      "Suggested role": "Return candidate"
     },
     {
       "State": "Utah",
       "Code": "UT",
       "Experience": "Bryce Canyon",
       "Category": "Outdoors & scenery",
-      "Season / timing": "Check locally",
+      "Season / timing": "May, Sep",
       "Predicted fit": "Consider",
-      "Personal interest": "Unrated",
+      "Personal interest": "Maybe",
       "Hours estimate": "",
       "Link / source URL": "",
-      "Research status": "Prior conversation; verify before booking"
+      "Research status": "Prior conversation; verify before booking",
+      "Planning context": "Distinctive hoodoos; separate southern Utah option; April may be snowy",
+      "Suggested role": "Return candidate"
     },
     {
       "State": "Utah",
       "Code": "UT",
       "Experience": "Canyonlands",
       "Category": "Outdoors & scenery",
-      "Season / timing": "Check locally",
+      "Season / timing": "Apr, May, Sep, Oct",
       "Predicted fit": "Consider",
-      "Personal interest": "Unrated",
+      "Personal interest": "Skip",
       "Hours estimate": "",
       "Link / source URL": "",
-      "Research status": "Prior conversation; verify before booking"
+      "Research status": "Prior conversation; verify before booking",
+      "Planning context": "Optional overlook excursion; not necessary for a representative visit",
+      "Suggested role": "Return candidate"
     },
     {
       "State": "Utah",
       "Code": "UT",
       "Experience": "Dinosaur National Monument",
-      "Category": "History & heritage",
-      "Season / timing": "Check locally",
+      "Category": "Outdoors & scenery",
+      "Season / timing": "May–Sep",
       "Predicted fit": "High",
-      "Personal interest": "Unrated",
+      "Personal interest": "Skip",
       "Hours estimate": "",
       "Link / source URL": "",
-      "Research status": "Prior conversation; verify before booking"
+      "Research status": "Prior conversation; verify before booking",
+      "Planning context": "Separate destination; not needed for a Moab getaway",
+      "Suggested role": "Return candidate"
     },
     {
       "State": "Utah",
       "Code": "UT",
       "Experience": "Guided easy slot canyon tour",
       "Category": "Outdoors & scenery",
-      "Season / timing": "Check locally",
+      "Season / timing": "Apr, May, Sep, Oct",
       "Predicted fit": "Consider",
-      "Personal interest": "Unrated",
+      "Personal interest": "Maybe",
       "Hours estimate": "",
       "Link / source URL": "",
-      "Research status": "Prior conversation; verify before booking"
+      "Research status": "Prior conversation; verify before booking",
+      "Planning context": "Choose location after choosing a regional base; weather dependent",
+      "Suggested role": "Complement"
     },
     {
       "State": "Utah",
@@ -5679,70 +5772,82 @@
       "Category": "Wine & spirits",
       "Season / timing": "Check locally",
       "Predicted fit": "High",
-      "Personal interest": "Unrated",
+      "Personal interest": "Optional",
       "Hours estimate": "",
       "Link / source URL": "",
-      "Research status": "Prior conversation; verify before booking"
+      "Research status": "Prior conversation; verify before booking",
+      "Planning context": "Optional group-friendly distillery experience near Park City",
+      "Suggested role": "Complement"
     },
     {
       "State": "Utah",
       "Code": "UT",
       "Experience": "Luxury desert resort",
       "Category": "Spa & resort",
-      "Season / timing": "Check locally",
+      "Season / timing": "Apr, May, Sep, Oct",
       "Predicted fit": "High",
-      "Personal interest": "Unrated",
+      "Personal interest": "Interested",
       "Hours estimate": "",
       "Link / source URL": "",
-      "Research status": "Prior conversation; verify before booking"
+      "Research status": "Prior conversation; verify before booking",
+      "Planning context": "Potential base for Arches and a dark-sky experience",
+      "Suggested role": "Anchor"
     },
     {
       "State": "Utah",
       "Code": "UT",
       "Experience": "Park City Main Street",
-      "Category": "Outdoors & scenery",
+      "Category": "History & heritage",
       "Season / timing": "Check locally",
       "Predicted fit": "Consider",
-      "Personal interest": "Unrated",
+      "Personal interest": "Low interest",
       "Hours estimate": "",
       "Link / source URL": "",
-      "Research status": "Prior conversation; verify before booking"
+      "Research status": "Prior conversation; verify before booking",
+      "Planning context": "Historic former mining town; optional rather than a trip anchor",
+      "Suggested role": "Complement"
     },
     {
       "State": "Utah",
       "Code": "UT",
       "Experience": "Salt Lake City architecture",
       "Category": "History & heritage",
-      "Season / timing": "Check locally",
+      "Season / timing": "Apr–Oct",
       "Predicted fit": "High",
-      "Personal interest": "Unrated",
+      "Personal interest": "Explore further",
       "Hours estimate": "",
       "Link / source URL": "",
-      "Research status": "Prior conversation; verify before booking"
+      "Research status": "Prior conversation; verify before booking",
+      "Planning context": "McCune Mansion, State Capitol and Temple Square are concrete examples; check access",
+      "Suggested role": "Complement"
     },
     {
       "State": "Utah",
       "Code": "UT",
       "Experience": "Stargazing",
-      "Category": "History & heritage",
-      "Season / timing": "Check locally",
+      "Category": "Wildlife & nature",
+      "Season / timing": "Apr, May, Sep, Oct",
       "Predicted fit": "High",
-      "Personal interest": "Unrated",
+      "Personal interest": "Explore further",
       "Hours estimate": "",
       "Link / source URL": "",
-      "Research status": "Prior conversation; verify before booking"
+      "Research status": "Prior conversation; verify before booking",
+      "Planning context": "Consider a guided astronomy evening or resort programming; confirm availability",
+      "Suggested role": "Complement"
     },
     {
       "State": "Utah",
       "Code": "UT",
       "Experience": "Zion",
-      "Category": "History & heritage",
-      "Season / timing": "Check locally",
+      "Category": "Outdoors & scenery",
+      "Season / timing": "Apr, May, Sep, Oct",
       "Predicted fit": "High",
-      "Personal interest": "Unrated",
+      "Personal interest": "Maybe",
       "Hours estimate": "",
       "Link / source URL": "",
-      "Research status": "Prior conversation; verify before booking"
+      "Research status": "Prior conversation; verify before booking",
+      "Planning context": "Southern Utah alternative",
+      "Suggested role": "Return candidate"
     },
     {
       "State": "Vermont",
@@ -6343,6 +6448,90 @@
       "Hours estimate": "",
       "Link / source URL": "",
       "Research status": "Prior conversation; verify before booking"
+    },
+    {
+      "State": "Utah",
+      "Code": "UT",
+      "Experience": "Monte tasting menu",
+      "Category": "Culinary",
+      "Season / timing": "Check locally",
+      "Predicted fit": "Consider",
+      "Personal interest": "Unrated",
+      "Hours estimate": "",
+      "Link / source URL": "https://monteslc.com/",
+      "Research status": "Prior conversation; verify before booking",
+      "Planning context": "Salt Lake City fine dining; verify current menu and Michelin listing",
+      "Suggested role": "Complement"
+    },
+    {
+      "State": "Utah",
+      "Code": "UT",
+      "Experience": "McCune Mansion",
+      "Category": "History & heritage",
+      "Season / timing": "Selected tour dates",
+      "Predicted fit": "Consider",
+      "Personal interest": "Unrated",
+      "Hours estimate": "",
+      "Link / source URL": "https://www.preservationutah.org/guided-tours",
+      "Research status": "Prior conversation; verify before booking",
+      "Planning context": "Historic mansion with ornate interiors; check public guided tour schedule",
+      "Suggested role": "Complement"
+    },
+    {
+      "State": "Utah",
+      "Code": "UT",
+      "Experience": "Salt Lake Temple 2027 open house",
+      "Category": "History & heritage",
+      "Season / timing": "Apr–Oct 2027",
+      "Predicted fit": "Consider",
+      "Personal interest": "Unrated",
+      "Hours estimate": "",
+      "Link / source URL": "https://saltlaketemple2027.com/",
+      "Research status": "Prior conversation; verify before booking",
+      "Planning context": "Rare public interior access; confirm dates and reservations",
+      "Suggested role": "Complement"
+    },
+    {
+      "State": "Utah",
+      "Code": "UT",
+      "Experience": "State Capitol cherry blossoms",
+      "Category": "Gardens & flowers",
+      "Season / timing": "Apr",
+      "Predicted fit": "Consider",
+      "Personal interest": "Unrated",
+      "Hours estimate": "",
+      "Link / source URL": "",
+      "Research status": "Prior conversation; verify before booking",
+      "Planning context": "Bloom timing varies with weather",
+      "Suggested role": "Complement"
+    },
+    {
+      "State": "Utah",
+      "Code": "UT",
+      "Experience": "Hell's Backbone Grill & Farm",
+      "Category": "Culinary",
+      "Season / timing": "Spring–fall",
+      "Predicted fit": "Consider",
+      "Personal interest": "Unrated",
+      "Hours estimate": "",
+      "Link / source URL": "https://www.hellsbackbonegrill.com/",
+      "Research status": "Prior conversation; verify before booking",
+      "Planning context": "Destination dining in Boulder; suited to southern Utah return trip",
+      "Suggested role": "Return candidate"
+    },
+    {
+      "State": "Utah",
+      "Code": "UT",
+      "Experience": "Utah regional food tasting",
+      "Category": "Culinary",
+      "Season / timing": "Year-round",
+      "Predicted fit": "Consider",
+      "Personal interest": "Unrated",
+      "Hours estimate": "",
+      "Link / source URL": "",
+      "Research status": "Prior conversation; verify before booking",
+      "Planning context": "Pastrami burgers, funeral potatoes, Utah scones and Dutch oven traditions",
+      "Suggested role": "Complement"
     }
   ],
   "events": [
