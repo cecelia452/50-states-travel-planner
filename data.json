@@ -289,29 +289,6 @@
       "Decision": "Undecided"
     },
     {
-      "ID": "T19",
-      "Trip": "Utah parks",
-      "States": "UT",
-      "Option type": "Original",
-      "Primary theme": "Outdoors & scenery",
-      "Min nights": "4",
-      "Max nights": "6",
-      "Duration band": "6+ nights",
-      "Preferred months": "Apr, May, Sep",
-      "Alternative months": "Oct",
-      "Driving estimate": "Higher",
-      "Route / base": "Zion – Bryce – Moab",
-      "Notes": "Original comprehensive road trip, retained as an option; not necessary for first-state coverage.",
-      "Decision": "Undecided",
-      "Suggested intent": "Extended visit",
-      "Experience IDs": [
-        "UT:Arches",
-        "UT:Bryce Canyon",
-        "UT:Zion",
-        "UT:Canyonlands"
-      ]
-    },
-    {
       "ID": "T20",
       "Trip": "Santa Fe & Balloon Fiesta",
       "States": "NM",
@@ -454,27 +431,6 @@
       "Route / base": "Jackson – Yellowstone",
       "Notes": "Guided geysers; optional rodeo; Thermopolis separate detour",
       "Decision": "Undecided"
-    },
-    {
-      "ID": "T29",
-      "Trip": "Utah desert resort",
-      "States": "UT",
-      "Option type": "Alternative",
-      "Primary theme": "Spa & resort",
-      "Min nights": "3",
-      "Max nights": "4",
-      "Duration band": "4–5 nights",
-      "Preferred months": "Apr, May, Sep",
-      "Alternative months": "Oct",
-      "Driving estimate": "Moderate / flexible",
-      "Route / base": "Zion or Moab",
-      "Notes": "Original flexible resort option; choose one regional base rather than combining distant parks.",
-      "Decision": "Undecided",
-      "Suggested intent": "Flexible",
-      "Experience IDs": [
-        "UT:Luxury desert resort",
-        "UT:Stargazing"
-      ]
     },
     {
       "ID": "T30",
@@ -1214,16 +1170,19 @@
       "Alternative months": "",
       "Driving estimate": "Local / flexible",
       "Route / base": "Salt Lake City (2 nights) → fly to Moab (2–3 nights)",
-      "Notes": "First-visit option: Day 1 Salt Lake City arrival and regional food; Day 2 temple open house (2027 only), optional Capitol cherry blossoms and Monte tasting menu. No city rental car needed. Day 3 fly SLC–CNY, collect car and check into Hoodoo Moab; Goblin Valley only if early arrival allows. Day 4 Arches and guided stargazing. Four-night version: Day 5 spa and later flight home; skip Goblin Valley if arrival is late. Five-night version: Day 5 Goblin Valley and relaxation, Day 6 spa and flight home. Prefer walkable evening dining; Red Cliffs Lodge is a riverfront alternative. Avoid unnecessary Canyonlands, southern Utah or horseback riding additions. Check actual flight schedules, rental inventory, restaurant and temple reservations, moon phase, Jeep Safari dates and park requirements before booking. No dates or bookings committed.",
+      "Notes": "Two nights in Salt Lake City without a car, followed by a short flight to Moab and 2–3 nights at Hoodoo. Rent a car in Moab for daytime excursions; enjoy walkable dinners in the evening.\n\nFour nights: prioritize the main experiences and a spa day before flying home. Five nights: add a Goblin Valley excursion if flight timing prevents visiting on arrival day.\n\nRed Cliffs Lodge is an alternative if a riverfront stay is preferred. Confirm flight schedules, restaurant and temple availability, and dark-sky conditions before choosing dates.",
       "Decision": "Undecided",
       "Suggested intent": "First visit",
       "Experience IDs": [
+        "UT:Utah regional food tasting",
         "UT:Monte tasting menu",
         "UT:Salt Lake Temple 2027 open house",
-        "UT:Utah regional food tasting",
+        "UT:State Capitol cherry blossoms",
+        "UT:Hoodoo Moab & Spa Moab",
         "UT:Arches",
         "UT:Stargazing",
-        "UT:Hoodoo Moab & Spa Moab"
+        "UT:Goblin Valley State Park",
+        "UT:Red Cliffs Lodge"
       ]
     }
   ],
