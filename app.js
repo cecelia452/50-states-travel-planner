@@ -46,14 +46,14 @@ function readRoute(){
     f.type=choice(p.get('type'),['Core','Preferred','Original','Alternative','Christmas option','Custom']);
     f.decision=choice(p.get('decision'),statuses);f.intent=choice(p.get('intent'),intentOptions);
     f.search=search();f.christmas=p.get('christmas')==='1';
-    if(page==='Trips'&&all().some(t=>t.ID===p.get('trip')))detailId=p.get('trip');
+    if(page==='Trips'&&data.trips.some(t=>t.ID===p.get('trip')))detailId=p.get('trip');
   }
   if(page==='Wishlist'){
     ef.state=allowedState(p.get('state'));ef.search=search();
     ef.category=choice(p.get('category'),data.experiences.map(e=>e.Category));
     ef.rating=choice(p.get('rating'),ratings);ef.role=choice(p.get('role'),roleOptions);
   }
-  if(page==='Compare')compare=new Set((p.get('trips')||'').split(',').filter(id=>all().some(t=>t.ID===id)));
+  if(page==='Compare')compare=new Set((p.get('trips')||'').split(',').filter(id=>data.trips.some(t=>t.ID===id)));
 }
 function routeURL(){
   const url=new URL(location.href);url.search='';url.hash='';
@@ -62,10 +62,10 @@ function routeURL(){
   if(page==='States'&&state)p.set('state',state);
   if(page==='Trips'||page==='Calendar'){
     for(const [k,v] of Object.entries(f))if(v)p.set(k,k==='christmas'?'1':v);
-    if(page==='Trips'&&detailId)p.set('trip',detailId);
+    if(page==='Trips'&&detailId&&data.trips.some(t=>t.ID===detailId))p.set('trip',detailId);
   }
   if(page==='Wishlist')for(const [k,v] of Object.entries(ef))if(v)p.set(k,v);
-  if(page==='Compare'&&compare.size)p.set('trips',[...compare].join(','));
+  if(page==='Compare'){const publicIds=[...compare].filter(id=>data.trips.some(t=>t.ID===id));if(publicIds.length)p.set('trips',publicIds.join(','));}
   return url.pathname+url.search;
 }
 function syncRoute(replace=false){
