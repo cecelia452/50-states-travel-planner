@@ -2,7 +2,7 @@
 
 Planning my 50 before 50.
 
-A strategic US travel atlas with 50 states, 74 trip options, 419 experiences, 76 seasonal entries, 27 preference categories and 11 research bookmarks migrated from the existing planning workbook.
+A strategic US travel atlas with 50 states, 72 trip options, 419 experiences, 76 seasonal entries, 27 preference categories and 11 research bookmarks migrated from the existing planning workbook.
 
 ## Run locally
 
